@@ -30,7 +30,7 @@ public class OneEdit {
     int insertionsRemaining = 1;
     int smalli = 0;
     for (int largeri = 0; largeri < larger.length(); ++largeri) {
-      if (smaller.charAt(smalli) == larger.charAt(largeri)) smalli++;
+      if (smalli < smaller.length() && smaller.charAt(smalli) == larger.charAt(largeri)) smalli++;
       else if (insertionsRemaining == 0) return false;
       else insertionsRemaining--;
     }
